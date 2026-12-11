@@ -1,0 +1,12 @@
+streamlit>=1.40
+supabase
+bcrypt
+pandas
+altair
+numpy
+Pillow
+qrcode[pil]
+python-dotenv
+dlib-bin
+face_recognition_models
+setuptools<81
